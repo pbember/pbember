@@ -4,7 +4,7 @@
 
 - **[intersects](https://intersects.dev)**: a tool to help you build/test/ship 
 - **[intent: trade](https://intent-trade.com)**: a calm trade journal for web, iOS, and Android
-- **[MeterUsage](https://github.com/tilorahdotco/meterusage)**: a menu bar app for AI coding quota, on macOS with a Windows pre-release (open source, Electron beta)
+- **[meterusage](https://github.com/tilorahdotco/meterusage)**: a menu bar app for AI coding quota, on macOS, Linux, Windows (open source)
 
 ✦ Say hello
 
